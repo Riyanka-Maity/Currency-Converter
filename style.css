@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3efff;
+    min-height: 100vh;
+}
+
+nav {
+    background: #5b3cc4;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    background: white;
+    max-width: 450px;
+    margin: 65px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.container h1 {
+    text-align: center;
+    color: #49309c;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.btn {
+    background: #5b3cc4;
+    color: white;
+    border: none;
+    padding: 13px;
+    font-size: 17px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #42269c;
+}
+
+.result {
+    display: none;
+    margin-top: 25px;
+    padding: 18px;
+    background: #eee9ff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result h2 {
+    color: #49309c;
+    margin-bottom: 12px;
+}
+
+#converted-value {
+    font-size: 21px;
+    font-weight: bold;
+    color: #222;
+    overflow-wrap: anywhere;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+    color: #c0392b;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
+
+@media (max-width: 500px) {
+    .container {
+        margin: 35px 15px;
+        padding: 22px;
+    }
+
+    nav {
+        padding: 18px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+}

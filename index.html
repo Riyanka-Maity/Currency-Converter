@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Currency Converter</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <p>Convert currencies using live exchange rates.</p>
+
+        <form id="converter-form">
+
+            <label for="amount">Enter Amount</label>
+            <input type="number" id="amount"
+                   placeholder="Enter amount"
+                   min="0.01" step="any" value="1" required>
+
+            <label for="from-currency">From Currency</label>
+            <select id="from-currency">
+                <option value="INR">INR - Indian Rupee</option>
+                <option value="USD">USD - US Dollar</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="GBP">GBP - British Pound</option>
+                <option value="JPY">JPY - Japanese Yen</option>
+            </select>
+
+            <label for="to-currency">To Currency</label>
+            <select id="to-currency">
+                <option value="USD">USD - US Dollar</option>
+                <option value="INR">INR - Indian Rupee</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="GBP">GBP - British Pound</option>
+                <option value="JPY">JPY - Japanese Yen</option>
+            </select>
+
+            <button type="submit" class="btn">Convert</button>
+
+        </form>
+
+        <div id="result" class="result">
+            <h2>Conversion Result</h2>
+            <p id="converted-value"></p>
+        </div>
+
+        <p id="message"></p>
+    </div>
+
+    <footer>
+        Currency Converter Project | Built using HTML, CSS and JavaScript
+    </footer>
+
+</body>
+</html>
